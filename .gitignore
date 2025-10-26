@@ -1,0 +1,10 @@
+.venv/
+venv/
+**/checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
+runs/
+tb_logs/
